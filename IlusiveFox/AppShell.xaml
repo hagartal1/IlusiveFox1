@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="IlusiveFox.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:IlusiveFox"
+    xmlns:v="clr-namespace:IlusiveFox.Views"
+    Title="IlusiveFox"
+    Shell.FlyoutBehavior="Disabled">
+
+    <ShellContent ContentTemplate="{DataTemplate v:MainPage}" Route="MainPage" />
+    <ShellContent ContentTemplate="{DataTemplate v:LoginPage}" Route="LoginPage" />
+    <ShellContent ContentTemplate="{DataTemplate v:RegisterPage}" Route="RegisterPage" />
+
+
+</Shell>

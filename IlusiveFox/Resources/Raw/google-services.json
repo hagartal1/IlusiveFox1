@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166813121801",
+    "project_id": "ilusivefox",
+    "storage_bucket": "ilusivefox.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166813121801:android:67f79eca56d1f36fc8a7d8",
+        "android_client_info": {
+          "package_name": "com.meitar.ilusive_fox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi3kNTOG4Bp6B9uFB4rjvvbjnx-EevPPc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
